@@ -1,0 +1,63 @@
+# License
+
+本文采用**双许可**：
+
+## 文字内容 — CC BY 4.0
+
+文章正文、图表说明、附录等文字内容，采用
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+许可。
+
+你可以自由地：
+
+- **共享** — 在任何媒介、任何形式复制和分发本文；
+- **改编** — 修改、转换或以本文为基础进行创作；
+- 甚至用于商业目的。
+
+**条件**：必须注明出处并附上许可链接，说明是否做过修改。
+
+## 代码片段 — MIT
+
+文中的代码（包括伪代码、示例、脚本等，若有）采用 MIT 许可：
+
+```
+MIT License
+
+Copyright (c) 2026 The Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## 免责声明
+
+本文属**概念 / 思辨建模**，不是同行评审论文，不构成学术结论，也不提供任何形式化安全保证。
+文中标注为 B 档（类比）与 C 档（规范性主张）的内容请读者自行批判性阅读。
+
+## 引用本文
+
+> 作者. (2026). *从 M-P 神经元到约束消解：一次关于停机、中间态与价值边界的思辨建模*. GitHub. <https://github.com/<你的用户名>/<仓库名>>
+
+（发布后请把占位符替换成你的 GitHub 用户名和仓库名。）
+
+---
+
+## 发布前请检查
+
+`LICENSE` 里的 `Copyright (c) 2026 The Authors` 可以改成你的名字或 GitHub 用户名。
+如果你打算只用 CC BY 4.0（不用 MIT），也可以删掉代码部分，只保留第一段。

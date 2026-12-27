@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Temporary
+*.tmp
+*.log
+node_modules/
+
+# 大体积来源存档（如需公开可追溯到原始讨论，可删掉这行）
+# share_content.json
