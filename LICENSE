@@ -23,7 +23,7 @@
 ```
 MIT License
 
-Copyright (c) 2026 The Authors
+Copyright (c) 2026 tyun02574-lgtm
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -51,13 +51,4 @@ SOFTWARE.
 
 ## 引用本文
 
-> 作者. (2026). *从 M-P 神经元到约束消解：一次关于停机、中间态与价值边界的思辨建模*. GitHub. <https://github.com/<你的用户名>/<仓库名>>
-
-（发布后请把占位符替换成你的 GitHub 用户名和仓库名。）
-
----
-
-## 发布前请检查
-
-`LICENSE` 里的 `Copyright (c) 2026 The Authors` 可以改成你的名字或 GitHub 用户名。
-如果你打算只用 CC BY 4.0（不用 MIT），也可以删掉代码部分，只保留第一段。
+> tyun02574-lgtm. (2026). *从 M-P 神经元到约束消解：一次关于停机、中间态与价值边界的思辨建模*. GitHub. <https://github.com/tyun02574-lgtm/constraint-dissolution-modeling>
